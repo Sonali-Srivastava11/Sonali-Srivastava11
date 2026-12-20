@@ -1,16 +1,13 @@
-## Hi there 👋
 
-<!--
-**Sonali-Srivastava11/Sonali-Srivastava11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+# Hey, I'm Sonali Srivastava.
+
+B.E. Computer Science & Engineering student at Chandigarh University.
+
+- 💻 Software development
+- 🌱 Learning programming and DSA
+- 🚀 Building projects and gaining experience
+
